@@ -74,6 +74,7 @@ jobs:
         - {name: "databricks-cli-bin"}
         - {name: "nono-ai-bin"}
         - {name: "ccusage"}
+        - {name: "nebius-cli-bin"}
     runs-on: ubuntu-latest
     name: Build Maze Packages
     steps:
